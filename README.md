@@ -163,14 +163,6 @@ Do not interpret the absence of test files as a passing test suite.
 
 For high-impact or consequential decisions, do not use this prototype as the sole basis for action. Inspect the original documents and obtain qualified human review.
 
-## Project status
-
-This is an academic prototype. The supplied files are a partial source snapshot, so the complete application cannot be built or tested from this repository package alone. The next repository milestone is to add the original supporting modules, assets, and tests if they become available.
-
-## Contributing
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for guidance on proposed changes, bug reports, and pull requests.
-
 ---
 
 <div align="center">
